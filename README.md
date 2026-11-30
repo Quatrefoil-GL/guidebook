@@ -1,8 +1,8 @@
 ## Quatrefoil Calcit Guide Book
 
-### Calcit 0.44.0 升级
+### Calcit 0.52.0 升级
 
-开发使用配对的 Calcit CLI 和 `@calcit/procs` 0.44.0。文档导航通过具名 `docs-workflow.schema/Op` 派发。Reel 0.11 的面板和快捷键使用独立的 `reel.typed/Control` 回调，由 Docs Workflow 0.1.3 的组件接收。重新安装完整依赖图并构建；UI 补丁更新可能影响外观。本次未重新进行浏览器导航验收。
+开发使用配对的 Calcit CLI 和 `@calcit/procs` 0.52.0。文档导航通过具名 `docs-workflow.schema/Op` 派发。Reel 0.11 的面板和快捷键使用独立的 `reel.typed/Control` 回调，由 Docs Workflow 0.1.4 的组件接收。使用已发布的 Docs Workflow 0.1.4 和 Alerts 0.14.15。重新安装完整依赖图并构建；UI 补丁更新可能影响外观。本次未重新进行浏览器导航验收。
 
 ### Calcit 0.32.1 迁移记录
 
