@@ -1,8 +1,8 @@
 ## Quatrefoil Calcit Guide Book
 
-### Calcit 0.60.1 升级
+### Calcit 0.61.0 升级
 
-开发使用配对的 Calcit CLI 和 `@calcit/procs` 0.60.1，setup-calcit v1.5.2（caps 0.1.2）。源码与依赖版本无需改动；已通过 strict 校验、`calcit js` 与 Vite 构建，本次未重新进行浏览器导航验收。
+开发使用配对的 Calcit CLI 和 `@calcit/procs` 0.61.0，setup-calcit v1.5.2（caps 0.1.2）。已通过 strict 校验、`calcit js` 与 Vite 构建，本次未重新进行浏览器导航验收。
 
 ### Calcit 0.53.0 升级
 
