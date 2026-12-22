@@ -1,4 +1,4 @@
-{} (:calcit-version |0.69.6)
+{} (:calcit-version |0.75.0)
   :version |0.0.4
   :dependencies $ {}
     |calcit-lang/docs-workflow |0.1.15
